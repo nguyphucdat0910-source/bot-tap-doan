@@ -1,7 +1,7 @@
 import os
 from flask import Flask, request
 import requests
-TOKEN="EAAZCgcQJiYVsBTe1ORrkuiGbY4HA87JR0MFrB0PnFNmsmWxJzlAUl7kqc7ZBAxjWixeOBUGvH5xY1blnH02Ao7ooDyy37MgYc1oy8tDZBv74P6i4sdNI2Y9DT66LRQP0uALfwnB4p9XoYRTLsgKrZCSheEYDhtQwDSmL8XabZAbtkChcjzSF8Ta2ASc9MW9eZAMPeikPMl7E1hi7hT9oMwAs3hgf5WPieAdW6dlNmQkt2HLbyNSQfiWAZDZD"
+TOKEN="9239653701:AAGPJNuUJPZ9Urajxc-A3JDc0jzl1IDBTj4"
 app=Flask(__name__)
 @app.route('/')
 def home(): return 'Bot tap doan is running!'
